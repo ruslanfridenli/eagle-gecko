@@ -236,3 +236,4 @@
 - patch 79 — eagle gecko — markov muse
 - patch 80 — eagle gecko — markov muse
 - patch 81 — eagle gecko — markov muse
+- patch 82 — eagle gecko — markov muse
